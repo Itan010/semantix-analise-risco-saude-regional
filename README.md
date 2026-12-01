@@ -44,7 +44,23 @@ Para viabilizar esta análise, utilizaremos fontes públicas, estruturadas e nã
 
 ## 5. Visualização de Dados (Looker Studio)
 
-*Em desenvolvimento...*
+A análise foi realizada em Python (via Google Colab), utilizando as bibliotecas `pandas`, `matplotlib` e `seaborn`. O script completo está disponível na pasta [`notebooks/EDA_semantix_saude_regional.ipynb`](notebooks/EDA_semantix_saude_regional.ipynb).
+
+**Principais Tratamentos Realizados:*** Leitura e extração do arquivo `.zip` original da ANS.* Mapeamento e criação da coluna de Região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul) a partir da coluna de UF.* Tratamento de tipos numéricos e agrupamento (soma) do total de beneficiários por região.
+
+## 4. Relatório de Insights
+
+Com base na Análise Exploratória de Dados (EDA), os principais achados foram:
+
+1. **Concentração Extrema no Sudeste:** A região Sudeste concentra a esmagadora maioria dos beneficiários de planos de saúde do país, seguida pela região Sul. Isso demonstra que o mercado de saúde suplementar é altamente desigual no território nacional.
+
+2. **Desafios Regionais:** Regiões como Norte e Nordeste possuem uma base de beneficiários muito menor. Isso indica que operadoras nessas localidades podem enfrentar desafios diferentes de escala e sustentabilidade financeira, o que justifica a criação de modelos de risco regionalizados.
+   
+**Sugestões de Ações para a Semantix:**
+
+* Desenvolver modelos de IA (Early Warning Systems) com *baselines* específicos por região, em vez de usar uma média nacional.
+* Direcionar soluções de inteligência de dados para grandes operadoras do Sudeste (foco em eficiência) e para operadoras menores do Norte/Nordeste (foco em sobrevivência e risco).
+
 *(Aqui será inserido o link para o dashboard interativo no Looker Studio, contendo visões macro (mapas), temporais e tabelas de alerta regional).*
 
 ---
