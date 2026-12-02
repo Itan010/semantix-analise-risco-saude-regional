@@ -61,5 +61,7 @@ O dashboard interativo com os resultados finais foi construído no Looker Studio
  
 ---
 **Autor:** Italicio Natali
+
 **Curso:** Análise de Dados / EBAC
+
 **Parceiro:** Semantix
