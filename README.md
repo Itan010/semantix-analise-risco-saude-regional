@@ -57,7 +57,7 @@ Regiões como Norte e Centro-Oeste possuem uma base de beneficiários muito meno
 
 ## 5. Visualização de Dados (Looker Studio)
 O dashboard interativo com os resultados finais foi construído no Looker Studio, contendo gráficos de barras, proporção e KPIs.
- **(https://datastudio.google.com/reporting/ff30f676-09b1-4fd1-83d0-691209a4017a)**
+🔗**[Acessar o Dashboard Interativo](https://datastudio.google.com/reporting/ff30f676-09b1-4fd1-83d0-691209a4017a)**
  
 ---
 **Autor:** Italicio Natali
