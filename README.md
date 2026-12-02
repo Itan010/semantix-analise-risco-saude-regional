@@ -35,7 +35,10 @@ Para viabilizar esta análise, utilizaremos fontes públicas, estruturadas e nã
 ## 3. Análise Exploratória de Dados (EDA) e Tecnologias
 A análise foi realizada em Python (via Google Colab), utilizando as bibliotecas `pandas`, `matplotlib` e `seaborn`. O script completo está disponível na pasta [`notebooks/EDA_semantix_saude_regional.ipynb`](notebooks/EDA_semantix_saude_regional.ipynb).
 
-**Principais Tratamentos Realizados:*** Leitura e extração do arquivo `.zip` original da ANS.* Mapeamento e criação da coluna de Região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul) a partir da coluna de UF.* Tratamento de tipos numéricos e agrupamento (soma) do total de beneficiários por região.
+**Principais Tratamentos Realizados:**
+* Leitura e extração do arquivo `.zip` original da ANS.
+* Mapeamento e criação da coluna de Região (Norte, Nordeste, Centro-Oeste, Sudeste, Sul) a partir da coluna de UF.
+* Tratamento de tipos numéricos e agrupamento (soma) do total de beneficiários por região.
 
 ## 4. Relatório de Insights
 
@@ -47,7 +50,10 @@ A região Sudeste concentra a esmagadora maioria dos beneficiários de planos de
 2. **Desafios Regionais:**
 Regiões como Norte e Centro-Oeste possuem uma base de beneficiários muito menor. Isso indica que operadoras nessas localidades podem enfrentar desafios diferentes de escala e sustentabilidade financeira, o que justifica a criação de modelos de risco regionalizados.
    
-**Sugestões de Ações para a Semantix:*** Desenvolver modelos de IA (*Early Warning Systems*) com *baselines* específicos por região, em vez de usar uma média nacional.* Direcionar soluções de inteligência de dados para grandes operadoras do Sudeste (foco em eficiência) e para operadoras menores das regiões Norte/Nordeste (foco em sobrevivência e mitigação de risco).
+**Sugestões de Ações para a Semantix:**
+
+* Desenvolver modelos de IA (*Early Warning Systems*) com *baselines* específicos por região, em vez de usar uma média nacional.
+* Direcionar soluções de inteligência de dados para grandes operadoras do Sudeste (foco em eficiência) e para operadoras menores das regiões Norte/Nordeste (foco em sobrevivência e mitigação de risco).
 
 ## 5. Visualização de Dados (Looker Studio)
 O dashboard interativo com os resultados finais foi construído no Looker Studio, contendo gráficos de barras, proporção e KPIs.
