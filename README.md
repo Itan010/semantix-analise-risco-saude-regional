@@ -61,7 +61,7 @@ Com base na Análise Exploratória de Dados (EDA), os principais achados foram:
 * Desenvolver modelos de IA (Early Warning Systems) com *baselines* específicos por região, em vez de usar uma média nacional.
 * Direcionar soluções de inteligência de dados para grandes operadoras do Sudeste (foco em eficiência) e para operadoras menores do Norte/Nordeste (foco em sobrevivência e risco).
 
-*(Aqui será inserido o link para o dashboard interativo no Looker Studio, contendo visões macro (mapas), temporais e tabelas de alerta regional).*
+*[https://datastudio.google.com/reporting/ff30f676-09b1-4fd1-83d0-691209a4017a]*
 
 ---
 **Autor:** Italicio Natali
