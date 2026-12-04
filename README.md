@@ -42,23 +42,30 @@ A análise foi realizada em Python (via Google Colab), utilizando as bibliotecas
 
 ## 4. Relatório de Insights
 
-Com base na Análise Exploratória de Dados (EDA), os principais achados foram:
+Com base na Análise Exploratória de Dados (EDA) e nos cruzamentos realizados após os ajustes de filtragem (exclusão de planos exclusivamente odontológicos), os principais achados foram:
 
-1. **Concentração Extrema no Sudeste:**
-A região Sudeste concentra a esmagadora maioria dos beneficiários de planos de saúde do país (58%), seguida pela região Nordeste (16,8%) e Sul (13,3%). Isso demonstra que o mercado de saúde suplementar é altamente desigual no território nacional.
-
-2. **Desafios Regionais:**
-Regiões como Norte e Centro-Oeste possuem uma base de beneficiários muito menor. Isso indica que operadoras nessas localidades podem enfrentar desafios diferentes de escala e sustentabilidade financeira, o que justifica a criação de modelos de risco regionalizados.
+1. **Concentração de Mercado vs. Escala:**
    
+A região Sudeste concentra a esmagadora maioria dos beneficiários (57,9%), demonstrando um mercado maduro e com grande volume de dados. Em contrapartida, as regiões Norte e Centro-Oeste somam menos de 12% do total.
+   
+3. **O Risco da Falta de Escala:**
+   
+A análise evidenciou que o volume de beneficiários fora do eixo Sul-Sudeste é muito menor. Para operadoras nessas regiões, a falta de escala agrava a sustentabilidade financeira, tornando-as mais vulneráveis a variações na sinistralidade.
+
+3. **Sinistralidade Regional (Simulada):**
+
+A inclusão da métrica de sinistralidade média por região (como um proxy para os dados do DIOPS) demonstra que operadoras menores enfrentam um desafio duplo: menor base de clientes para diluir custos e pressão sobre as despesas assistenciais.
+
 **Sugestões de Ações para a Semantix:**
 
-* Desenvolver modelos de IA (*Early Warning Systems*) com *baselines* específicos por região, em vez de usar uma média nacional.
-* Direcionar soluções de inteligência de dados para grandes operadoras do Sudeste (foco em eficiência) e para operadoras menores das regiões Norte/Nordeste (foco em sobrevivência e mitigação de risco).
+**Early Warning Systems Regionalizados:**
+Criar modelos de IA que monitorem a sinistralidade de operadoras menores no Norte/Nordeste com baselines regionais, prevendo insolvência antes que afete os beneficiários.*
+**Inteligência para Expansão:** Usar os dados de concentração para direcionar soluções de eficiência operacional para o Sudeste (onde há volume) e soluções de redução de risco para o Norte/Nordeste.
 
 ## 5. Visualização de Dados (Looker Studio)
-O dashboard interativo com os resultados finais foi construído no Looker Studio, contendo gráficos de barras, proporção e KPIs.
-🔗**[Acessar o Dashboard Interativo](https://datastudio.google.com/reporting/ff30f676-09b1-4fd1-83d0-691209a4017a)**
- 
+
+O dashboard interativo foi construído no Looker Studio, contendo gráficos de barras (com rótulos de dados visíveis), gráfico de rosca (com tabela de apoio para melhor leitura), KPIs (com período de referência) e filtros interativos para explorar os dados.
+ **[Acessar o Dashboard Interativo]([COLE_O_SEU_LINK_AQUI](https://colab.research.google.com/drive/1rSO4VTWVUL9Lr4YErLkmLu4y6XOdMllQ?usp=sharing))**
 ---
 **Autor:** Italicio Natali
 
