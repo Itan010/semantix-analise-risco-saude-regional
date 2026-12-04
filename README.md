@@ -48,7 +48,7 @@ Com base na Análise Exploratória de Dados (EDA) e nos cruzamentos realizados a
    
 A região Sudeste concentra a esmagadora maioria dos beneficiários (57,9%), demonstrando um mercado maduro e com grande volume de dados. Em contrapartida, as regiões Norte e Centro-Oeste somam menos de 12% do total.
    
-3. **O Risco da Falta de Escala:**
+2. **O Risco da Falta de Escala:**
    
 A análise evidenciou que o volume de beneficiários fora do eixo Sul-Sudeste é muito menor. Para operadoras nessas regiões, a falta de escala agrava a sustentabilidade financeira, tornando-as mais vulneráveis a variações na sinistralidade.
 
