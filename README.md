@@ -65,7 +65,7 @@ Criar modelos de IA que monitorem a sinistralidade de operadoras menores no Nort
 ## 5. Visualização de Dados (Looker Studio)
 
 O dashboard interativo foi construído no Looker Studio, contendo gráficos de barras (com rótulos de dados visíveis), gráfico de rosca (com tabela de apoio para melhor leitura), KPIs (com período de referência) e filtros interativos para explorar os dados.
- **[Acessar o Dashboard Interativo](https://colab.research.google.com/drive/1rSO4VTWVUL9Lr4YErLkmLu4y6XOdMllQ?usp=sharing))**
+ **[Acessar o Dashboard Interativo](https://datastudio.google.com/reporting/ff30f676-09b1-4fd1-83d0-691209a4017a)**
 ---
 **Autor:** Italicio Natali
 
