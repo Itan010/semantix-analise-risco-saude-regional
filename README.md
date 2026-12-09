@@ -22,7 +22,7 @@ Através da Análise Exploratória de Dados (EDA) de bases financeiras públicas
 
 ## 2. Levantamento das Fontes de Dados
 
-Para viabilizar esta análise, utilizaremos fontes públicas, estruturadas e não confidenciais ou de acesso público:
+Para viabilizar esta análise, utilizaremos fontes de dados públicas, estruturadas e de livre acesso:
 
 * **ANS (Agência Nacional de Saúde Suplementar) - DIOPS:**
   
