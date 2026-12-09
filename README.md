@@ -4,7 +4,7 @@ Este repositório contém o desenvolvimento do projeto prático de parceria entr
 
 ## 1. Dissertação sobre o Problema
 
-**Descrição Detalhada do Problema:**
+**Descrição do Problema:**
 
 O mercado de saúde suplementar no Brasil é marcado por enormes disparidades regionais. Enquanto a região Sudeste concentra a maior parte dos beneficiários e das operadoras, outras regiões (como Norte e Nordeste) enfrentam dinâmicas de mercado muito diferentes, com operadoras de pequeno e médio porte operando em margens apertadas. O problema central é a **dificuldade de monitorar a saúde financeira e a sustentabilidade dessas operadoras de forma regionalizada**, o que impede a identificação precoce de crises locais que podem deixar milhares de beneficiários desassistidos.
 
