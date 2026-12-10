@@ -55,7 +55,7 @@ A análise foi realizada em Python (via Google Colab). Para garantir a acurácia
 
 Com base na análise dos dados filtrados e da evolução temporal, os principais achados foram:
 
-1. **Evolução e Concentração:** Observa-se que a região Sudeste concentra a esmagadora maioria dos beneficiários (aprox. 58%) de forma estável ao longo dos meses analisados. O volume de beneficiários cresce de forma lenta, evidenciando um mercado maduro.
+"1. Evolução e Concentração: Observa-se que a região Sudeste concentra a maioria dos beneficiários (aprox. 54,4%) de forma estável ao longo dos meses analisados, seguida pelo Nordeste (19,3%). O volume de beneficiários cresce de forma lenta, evidenciando um mercado maduro."
    
 2. **O Risco da Falta de Escala (Norte/Nordeste):** A análise cruzada revelou que as regiões Norte e Nordeste possuem um número drasticamente menor de beneficiários (juntas, somam menos de 21%). A baixa escala geográfica é um fator de risco real para a sustentabilidade financeira dessas operadoras locais, que têm menos margem para diluir custos assistenciais.
    
